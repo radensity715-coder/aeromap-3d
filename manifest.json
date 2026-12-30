@@ -1,0 +1,18 @@
+{
+  "name": "AeroMap 3D Pro",
+  "short_name": "AeroMap 3D",
+  "description": "Aplikasi navigasi GPS 3D modern dengan dukungan layar Portrait & Landscape, gedung 3D, multi-rute, dan panduan suara Bahasa Indonesia.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b14",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
